@@ -1,0 +1,200 @@
+<TRACK
+  NAME VIDEO
+  PEAKCOL 16777471
+  BEAT -1
+  AUTOMODE 0
+  VOLPAN 1 0 -1 -1 1
+  MUTESOLO 0 0 0
+  IPHASE 0
+  PLAYOFFS 0 1
+  ISBUS 1 1
+  BUSCOMP 0 0 0 0 0
+  SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+  REC 0 0 1 0 0 0 0 0
+  VU 2
+  TRACKHEIGHT 33 0 0 0 0 0 0
+  INQ 0 0 0 0.5 100 0 0 100
+  NCHAN 2
+  FX 1
+  TRACKID {E60F4DD8-BA29-4AAF-991A-E4FB2E499AD5}
+  PERF 0
+  UNDO_HAS_TRACKENV
+  MIDIOUT -1
+  MAINSEND 1 0
+>
+<TRACK
+  NAME Sound
+  PEAKCOL 25198847
+  BEAT -1
+  AUTOMODE 0
+  VOLPAN 1 0 -1 -1 1
+  MUTESOLO 0 0 0
+  IPHASE 0
+  PLAYOFFS 0 1
+  ISBUS 0 0
+  BUSCOMP 0 0 0 0 0
+  SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+  REC 0 0 1 0 0 0 0 0
+  VU 2
+  TRACKHEIGHT 0 0 0 0 0 0 0
+  INQ 0 0 0 0.5 100 0 0 100
+  NCHAN 2
+  FX 1
+  TRACKID {AFC08FB3-BFE4-40AE-97D4-8892B1EAD3D9}
+  PERF 0
+  UNDO_HAS_TRACKENV
+  MIDIOUT -1
+  MAINSEND 1 0
+  <FXCHAIN
+    WNDRECT -1080 162 655 408
+    SHOW 2
+    LASTSEL 1
+    DOCKED 0
+    BYPASS 1 0 0
+    <VIDEO_EFFECT "Video processor" ""
+      <CODE
+        |// Text/timecode overlay
+        |#text=""; // set to string to override
+        |font="Arial";
+        |
+        |//@param1:size 'text height' 0.05 0.01 0.2 0.1 0.001
+        |//@param2:ypos 'y position' 0.95 0 1 0.5 0.01
+        |//@param3:xpos 'x position' 0.5 0 1 0.5 0.01
+        |//@param4:border 'bg pad' 0.1 0 1 0.5 0.01
+        |//@param5:fgc 'text bright' 1.0 0 1 0.5 0.01
+        |//@param6:fga 'text alpha' 1.0 0 1 0.5 0.01
+        |//@param7:bgc 'bg bright' 0.75 0 1 0.5 0.01
+        |//@param8:bga 'bg alpha' 0.5 0 1 0.5 0.01
+        |//@param9:bgfit 'fit bg to text' 0 0 1 0.5 1
+        |//@param10:ignoreinput 'ignore input' 0 0 1 0.5 1
+        |
+        |//@param12:tc 'show timecode' 0 0 1 0.5 1
+        |//@param13:tcdf 'dropframe timecode' 0 0 1 0.5 1
+        |
+        |input = ignoreinput ? -2:0;
+        |project_wh_valid===0 ? input_info(input,project_w,project_h);
+        |gfx_a2=0;
+        |gfx_blit(input,1);
+        |gfx_setfont(size*project_h,font);
+        |tc>0.5 ? (
+        |  t = floor((project_time + project_timeoffs) * framerate + 0.0000001);
+        |  f = ceil(framerate);
+        |  tcdf > 0.5 && f != framerate ? (
+        |    period = floor(framerate * 600);
+        |    ds = floor(framerate * 60);
+        |    ds > 0 ? t += 18 * ((t / period)|0) + ((((t%period)-2)/ds)|0)*2;
+        |  );
+        |  sprintf(#text,"%02d:%02d:%02d:%02d",(t/(f*3600))|0,(t/(f*60))%60,(t/f)%60,t%f);
+        |) : strcmp(#text,"")==0 ? input_get_name(-1,#text);
+        |gfx_str_measure(#text,txtw,txth);
+        |b = (border*txth)|0;
+        |yt = ((project_h - txth - b*2)*ypos)|0;
+        |xp = (xpos * (project_w-txtw))|0;
+        |gfx_set(bgc,bgc,bgc,bga);
+        |bga>0?gfx_fillrect(bgfit?xp-b:0, yt, bgfit?txtw+b*2:project_w, txth+b*2);
+        |gfx_set(fgc,fgc,fgc,fga);
+        |gfx_str_draw(#text,xp,yt+b);
+      >
+      CODEPARM 0.05 0.95 0.5 0.1 1 1 0.75 0.5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    >
+    PRESETNAME "Overlay: Text/Timecode"
+    FLOATPOS 0 0 0 0
+    FXID {07CBDAD0-AA3D-4A1E-84FD-48950622B9F0}
+    WAK 0 0
+    BYPASS 1 0 0
+    <VIDEO_EFFECT "Video processor" ""
+      <CODE
+        |// Track opacity/zoom/pan
+        |//@param1:opacity 'opacity' 1
+        |//@param2:zoom 'zoom' 0 -10 10 0
+        |//@param3:xoffs 'X offset' 0 -1 1 0
+        |//@param4:yoffs 'Y offset' 0 -1 1 0
+        |//@param5:rotate 'rotate' 0 -360 360 0 1
+        |//@param7:filter 'filter' 0 0 1 0.5 1
+        |//@param8:clear 'clear bg' 1 0 1 0.5 1
+        |//@param9:force_w 'force width' 0 0 2600 1024 2
+        |//@param10:force_h 'force height' 0 0 2600 1024 2
+        |//@param11:paspect 'preserve aspect' 1 0 1 0.5 1
+        |
+        |(bg_img=input_ismaster() ? -2 : input_track(0)) ? (
+        |  force_w &= -2; force_h &= -2;
+        |  force_w && !force_h ? force_h = (force_w * project_h / project_w)&-2;
+        |  force_h && !force_w ? force_w = (force_h * project_w / project_h)&-2;
+        |  force_w>0 && force_h>0 ? ( project_w=force_w; project_h=force_h );
+        |
+        |  w = opacity < 0.01 ? 0 : opacity > 0.99 ? 1 : opacity;
+        |  gfx_a2=0;
+        |  gfx_blit((w < 1 || clear < 0.5) ? bg_img : -2,1);
+        |
+        |  w > 0 ? (
+        |    gfx_mode = filter>0.5 ? 256 : 0;
+        |    gfx_a=w;
+        |    z = 10^(zoom/10);
+        |    dw = (project_w*z)&-2;
+        |    dh = (project_h*z)&-2;
+        |    x = (project_w - dw + xoffs*(project_w+dw))*.5;
+        |    y = (project_h - dh + yoffs*(project_h+dh))*.5;
+        |    rotate == 0 ? gfx_blit(0,paspect, x|0,y|0,dw,dh) : (
+        |      input_info(0,srcw,srch);
+        |      sc=2.0; sc2=sc*.5 - 0.5;
+        |      gfx_rotoblit(0,rotate*$pi/180,(x-dw*sc2)|0,(y-dh*sc2)|0,dw*sc,dh*sc, -srcw*sc2, -srch*sc2, srcw*sc, srch*sc);
+        |    );
+        |  );
+        |);
+      >
+      CODEPARM 1 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    >
+    PRESETNAME "Basic helpers: Track opacity/zoom/pan"
+    FLOATPOS 0 0 0 0
+    FXID {051A414B-36F7-40F7-A52E-94EE5DB4DA46}
+    WAK 0 0
+    BYPASS 0 0 0
+    <VIDEO_EFFECT "Video processor" ""
+      <CODE
+        |// Item fades affect video
+        |input_track(0) > 0 ? (
+        |  input_info(0,project_w,project_h,0,ta=0);
+        |  ta < 1 ? (
+        |    gfx_blit(input_next_item(0),1);
+        |    (gfx_a=ta)>0 ? gfx_blit(0,1);
+        |  );
+        |);
+      >
+      CODEPARM 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+    >
+    PRESETNAME "Basic helpers: Item fades affect video"
+    FLOATPOS 0 0 0 0
+    FXID {A99B71F6-E2C5-46F5-B68C-0328FB135C1B}
+    WAK 0 0
+  >
+>
+<TRACK
+  NAME MUTED
+  PEAKCOL 22501267
+  BEAT -1
+  AUTOMODE 0
+  VOLPAN 1 0 -1 -1 1
+  MUTESOLO 0 0 0
+  IPHASE 0
+  PLAYOFFS 0 1
+  ISBUS 2 -1
+  BUSCOMP 0 0 0 0 0
+  SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+  REC 0 0 1 0 0 0 0 0
+  VU 2
+  TRACKHEIGHT 0 0 0 0 0 0 0
+  INQ 0 0 0 0.5 100 0 0 100
+  NCHAN 2
+  FX 1
+  TRACKID {C313C456-28FC-41CF-8BF2-0D2F41C292A8}
+  PERF 0
+  UNDO_HAS_TRACKENV
+  MIDIOUT -1
+  MAINSEND 0 0
+  <FXCHAIN
+    WNDRECT -2536 52 655 408
+    SHOW 0
+    LASTSEL 0
+    DOCKED 0
+  >
+>
