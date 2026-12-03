@@ -1,0 +1,1161 @@
+<REAPER_PROJECT 0.1 "7.30/win64" 1737573246
+  RIPPLE 0
+  GROUPOVERRIDE 0 0 0
+  AUTOXFADE 129
+  ENVATTACH 1
+  POOLEDENVATTACH 0
+  MIXERUIFLAGS 11 52
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 600
+  GRID 3455 8 1 8 1 0 0 0
+  TIMEMODE 5 5 5 30 0 -1 -1
+  VIDEO_CONFIG 1920 1080 256
+  PANMODE 3
+  CURSOR 3.52914291823993
+  ZOOM 50.72053021000121 0 0
+  VZOOMEX 2 0
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
+  MIDIEDITOR -12254660 0 0
+  LOOP 0
+  LOOPGRAN 0 4
+  RECORD_PATH "media" ""
+  <RECORD_CFG
+    ZXZhdxgAAA==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE /_render/V2
+  RENDER_PATTERN $region_Gore_M
+  RENDER_FMT 0 1 48000
+  RENDER_1X 0
+  RENDER_RANGE 5 0 0 18 0
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 8
+  RENDER_DITHER 0
+  TIMELOCKMODE 1
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 0
+  DEFPITCHMODE 589824 0
+  MISCOPTS 1
+  TAKELANE 0
+  SAMPLERATE 96000 1 0
+  <RENDER_CFG
+    ZXZhdxgAAQ==
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 800 1600 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4
+  PLAYRATE 1 0 0.25 4
+  SELECTION 0 0
+  SELECTION2 0 0
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 130 1
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 1 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 1 0 -1 -1 1
+  MASTER_FX 1
+  MASTER_SEL 0
+  <MASTERFXLIST
+    WNDRECT 24 52 966 438
+    SHOW 0
+    LASTSEL 0
+    DOCKED 0
+    BYPASS 0 0 0
+    <VST "VST: ReaLimit (Cockos)" realimit.dll 0 "" 1919708532<565354726C6D747265616C696D697400> ""
+      dG1scu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAMAAAAAEAAAAAABAA
+      AwAAAAAAAAAAAAAAAAAAAJqZmZmZmcm/AgAAAAAAAAAAAAAAAAAAAD+fduMQw8Y/
+      AAAQAAAA
+    >
+    FLOATPOS 56 84 736 391
+    FXID {DCF11A59-4118-42EF-B1A8-EB7A4FD4A2A8}
+    WAK 0 0
+    BYPASS 0 0 0
+    <VST "VST3: Rolling Sampler (BirdBird)" "Rolling Sampler.vst3" 0 "" 554148206{ABCDEF019182FAEB4269726251756933} ""
+      bqEHIe5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAABAEAAAEAAAD//xAA
+      9AAAAAEAAABQYXJhbWV0ZXJzAAABAlBBUkFNAAECaWQAAQgFRnJlZXplAHZhbHVlAAEJBAAAAAAAAAAAAHNhbXBsZXIAAQZ3YXZlZm9ybS16b29tAAEJBAAAAAAAAPA/
+      cGF1c2UAAQEDcmVjb3JkLWR1cmF0aW9uAAEFAS0AAABub2lzZS10aHJlc2hvbGQAAQkEAAAAAABAX8BjaGFubmVsLW1vZGUAAQUBAAAAAHByZXZpZXctb25seQABAQMA
+      AAAAAAAAAABKVUNFUHJpdmF0ZURhdGEAAQFCeXBhc3MAAQEDAB0AAAAAAAAASlVDRVByaXZhdGVEYXRhAAAAAAAAAAA=
+      AAAQAAAA
+    >
+    FLOATPOS 56 84 2133 201
+    FXID {9BA8D2F4-4A53-404A-9747-0FDA43F345FD}
+    WAK 0 0
+  >
+  <MASTERPLAYSPEEDENV
+    EGUID {A912EB9C-BE44-49C8-ADE5-E1EF50E0E0FB}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {E1EB9792-5303-49D2-A4B2-6054414158B3}
+    ACT 0 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  <PROJBAY
+  >
+  <TRACK {E60F4DD8-BA29-4AAF-991A-E4FB2E499AD5}
+    NAME VIDEO
+    PEAKCOL 16777471
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 1 1
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 25 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {E60F4DD8-BA29-4AAF-991A-E4FB2E499AD5}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {AFC08FB3-BFE4-40AE-97D4-8892B1EAD3D9}
+    NAME Sound
+    PEAKCOL 25198847
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 25 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {AFC08FB3-BFE4-40AE-97D4-8892B1EAD3D9}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT -1223 162 798 408
+      SHOW 0
+      LASTSEL 2
+      DOCKED 0
+      BYPASS 1 0 0
+      <VIDEO_EFFECT "Video processor" ""
+        <CODE
+          |// Text/timecode overlay
+          |#text=""; // set to string to override
+          |font="Arial";
+          |
+          |//@param1:size 'text height' 0.05 0.01 0.2 0.1 0.001
+          |//@param2:ypos 'y position' 0.95 0 1 0.5 0.01
+          |//@param3:xpos 'x position' 0.5 0 1 0.5 0.01
+          |//@param4:border 'bg pad' 0.1 0 1 0.5 0.01
+          |//@param5:fgc 'text bright' 1.0 0 1 0.5 0.01
+          |//@param6:fga 'text alpha' 1.0 0 1 0.5 0.01
+          |//@param7:bgc 'bg bright' 0.75 0 1 0.5 0.01
+          |//@param8:bga 'bg alpha' 0.5 0 1 0.5 0.01
+          |//@param9:bgfit 'fit bg to text' 0 0 1 0.5 1
+          |//@param10:ignoreinput 'ignore input' 0 0 1 0.5 1
+          |
+          |//@param12:tc 'show timecode' 0 0 1 0.5 1
+          |//@param13:tcdf 'dropframe timecode' 0 0 1 0.5 1
+          |
+          |input = ignoreinput ? -2:0;
+          |project_wh_valid===0 ? input_info(input,project_w,project_h);
+          |gfx_a2=0;
+          |gfx_blit(input,1);
+          |gfx_setfont(size*project_h,font);
+          |tc>0.5 ? (
+          |  t = floor((project_time + project_timeoffs) * framerate + 0.0000001);
+          |  f = ceil(framerate);
+          |  tcdf > 0.5 && f != framerate ? (
+          |    period = floor(framerate * 600);
+          |    ds = floor(framerate * 60);
+          |    ds > 0 ? t += 18 * ((t / period)|0) + ((((t%period)-2)/ds)|0)*2;
+          |  );
+          |  sprintf(#text,"%02d:%02d:%02d:%02d",(t/(f*3600))|0,(t/(f*60))%60,(t/f)%60,t%f);
+          |) : strcmp(#text,"")==0 ? input_get_name(-1,#text);
+          |gfx_str_measure(#text,txtw,txth);
+          |b = (border*txth)|0;
+          |yt = ((project_h - txth - b*2)*ypos)|0;
+          |xp = (xpos * (project_w-txtw))|0;
+          |gfx_set(bgc,bgc,bgc,bga);
+          |bga>0?gfx_fillrect(bgfit?xp-b:0, yt, bgfit?txtw+b*2:project_w, txth+b*2);
+          |gfx_set(fgc,fgc,fgc,fga);
+          |gfx_str_draw(#text,xp,yt+b);
+        >
+        CODEPARM 0.05 0.95 0.5 0.1 1 1 0.75 0.5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      >
+      PRESETNAME "Overlay: Text/Timecode"
+      FLOATPOS 0 0 0 0
+      FXID {07CBDAD0-AA3D-4A1E-84FD-48950622B9F0}
+      WAK 0 0
+      BYPASS 1 0 0
+      <VIDEO_EFFECT "Video processor" ""
+        <CODE
+          |// Track opacity/zoom/pan
+          |//@param1:opacity 'opacity' 1
+          |//@param2:zoom 'zoom' 0 -10 10 0
+          |//@param3:xoffs 'X offset' 0 -1 1 0
+          |//@param4:yoffs 'Y offset' 0 -1 1 0
+          |//@param5:rotate 'rotate' 0 -360 360 0 1
+          |//@param7:filter 'filter' 0 0 1 0.5 1
+          |//@param8:clear 'clear bg' 1 0 1 0.5 1
+          |//@param9:force_w 'force width' 0 0 2600 1024 2
+          |//@param10:force_h 'force height' 0 0 2600 1024 2
+          |//@param11:paspect 'preserve aspect' 1 0 1 0.5 1
+          |
+          |(bg_img=input_ismaster() ? -2 : input_track(0)) ? (
+          |  force_w &= -2; force_h &= -2;
+          |  force_w && !force_h ? force_h = (force_w * project_h / project_w)&-2;
+          |  force_h && !force_w ? force_w = (force_h * project_w / project_h)&-2;
+          |  force_w>0 && force_h>0 ? ( project_w=force_w; project_h=force_h );
+          |
+          |  w = opacity < 0.01 ? 0 : opacity > 0.99 ? 1 : opacity;
+          |  gfx_a2=0;
+          |  gfx_blit((w < 1 || clear < 0.5) ? bg_img : -2,1);
+          |
+          |  w > 0 ? (
+          |    gfx_mode = filter>0.5 ? 256 : 0;
+          |    gfx_a=w;
+          |    z = 10^(zoom/10);
+          |    dw = (project_w*z)&-2;
+          |    dh = (project_h*z)&-2;
+          |    x = (project_w - dw + xoffs*(project_w+dw))*.5;
+          |    y = (project_h - dh + yoffs*(project_h+dh))*.5;
+          |    rotate == 0 ? gfx_blit(0,paspect, x|0,y|0,dw,dh) : (
+          |      input_info(0,srcw,srch);
+          |      sc=2.0; sc2=sc*.5 - 0.5;
+          |      gfx_rotoblit(0,rotate*$pi/180,(x-dw*sc2)|0,(y-dh*sc2)|0,dw*sc,dh*sc, -srcw*sc2, -srch*sc2, srcw*sc, srch*sc);
+          |    );
+          |  );
+          |);
+        >
+        CODEPARM 1 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      >
+      PRESETNAME "Basic helpers: Track opacity/zoom/pan"
+      FLOATPOS 0 0 0 0
+      FXID {051A414B-36F7-40F7-A52E-94EE5DB4DA46}
+      WAK 0 0
+      BYPASS 0 0 0
+      <VIDEO_EFFECT "Video processor" ""
+        <CODE
+          |// Item fades affect video
+          |input_track(0) > 0 ? (
+          |  input_info(0,project_w,project_h,0,ta=0);
+          |  ta < 1 ? (
+          |    gfx_blit(input_next_item(0),1);
+          |    (gfx_a=ta)>0 ? gfx_blit(0,1);
+          |  );
+          |);
+        >
+        CODEPARM 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      >
+      PRESETNAME "Basic helpers: Item fades affect video"
+      FLOATPOS 0 0 0 0
+      FXID {A99B71F6-E2C5-46F5-B68C-0328FB135C1B}
+      WAK 0 0
+    >
+  >
+  <TRACK {C313C456-28FC-41CF-8BF2-0D2F41C292A8}
+    NAME MUTED
+    PEAKCOL 22501267
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 2 -1
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 25 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C313C456-28FC-41CF-8BF2-0D2F41C292A8}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 0 0
+    <FXCHAIN
+      WNDRECT -2536 52 655 408
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 1 0 0
+      <VIDEO_EFFECT "Video processor" ""
+        <CODE
+          |// Text/timecode overlay
+          |#text=""; // set to string to override
+          |font="Arial";
+          |
+          |//@param1:size 'text height' 0.05 0.01 0.2 0.1 0.001
+          |//@param2:ypos 'y position' 0.95 0 1 0.5 0.01
+          |//@param3:xpos 'x position' 0.5 0 1 0.5 0.01
+          |//@param4:border 'bg pad' 0.1 0 1 0.5 0.01
+          |//@param5:fgc 'text bright' 1.0 0 1 0.5 0.01
+          |//@param6:fga 'text alpha' 1.0 0 1 0.5 0.01
+          |//@param7:bgc 'bg bright' 0.75 0 1 0.5 0.01
+          |//@param8:bga 'bg alpha' 0.5 0 1 0.5 0.01
+          |//@param9:bgfit 'fit bg to text' 0 0 1 0.5 1
+          |//@param10:ignoreinput 'ignore input' 0 0 1 0.5 1
+          |
+          |//@param12:tc 'show timecode' 0 0 1 0.5 1
+          |//@param13:tcdf 'dropframe timecode' 0 0 1 0.5 1
+          |
+          |input = ignoreinput ? -2:0;
+          |project_wh_valid===0 ? input_info(input,project_w,project_h);
+          |gfx_a2=0;
+          |gfx_blit(input,1);
+          |gfx_setfont(size*project_h,font);
+          |tc>0.5 ? (
+          |  t = floor((project_time + project_timeoffs) * framerate + 0.0000001);
+          |  f = ceil(framerate);
+          |  tcdf > 0.5 && f != framerate ? (
+          |    period = floor(framerate * 600);
+          |    ds = floor(framerate * 60);
+          |    ds > 0 ? t += 18 * ((t / period)|0) + ((((t%period)-2)/ds)|0)*2;
+          |  );
+          |  sprintf(#text,"%02d:%02d:%02d:%02d",(t/(f*3600))|0,(t/(f*60))%60,(t/f)%60,t%f);
+          |) : strcmp(#text,"")==0 ? input_get_name(-1,#text);
+          |gfx_str_measure(#text,txtw,txth);
+          |b = (border*txth)|0;
+          |yt = ((project_h - txth - b*2)*ypos)|0;
+          |xp = (xpos * (project_w-txtw))|0;
+          |gfx_set(bgc,bgc,bgc,bga);
+          |bga>0?gfx_fillrect(bgfit?xp-b:0, yt, bgfit?txtw+b*2:project_w, txth+b*2);
+          |gfx_set(fgc,fgc,fgc,fga);
+          |gfx_str_draw(#text,xp,yt+b);
+        >
+        CODEPARM 0.05 0.95 0.5 0.1 1 1 0.75 0.5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      >
+      PRESETNAME "Overlay: Text/Timecode"
+      FLOATPOS 0 0 0 0
+      FXID {E91E527D-975B-4461-9181-D3376EF9D6ED}
+      WAK 0 0
+      BYPASS 1 0 0
+      <VIDEO_EFFECT "Video processor" ""
+        <CODE
+          |// Track opacity/zoom/pan
+          |//@param1:opacity 'opacity' 1
+          |//@param2:zoom 'zoom' 0 -10 10 0
+          |//@param3:xoffs 'X offset' 0 -1 1 0
+          |//@param4:yoffs 'Y offset' 0 -1 1 0
+          |//@param5:rotate 'rotate' 0 -360 360 0 1
+          |//@param7:filter 'filter' 0 0 1 0.5 1
+          |//@param8:clear 'clear bg' 1 0 1 0.5 1
+          |//@param9:force_w 'force width' 0 0 2600 1024 2
+          |//@param10:force_h 'force height' 0 0 2600 1024 2
+          |//@param11:paspect 'preserve aspect' 1 0 1 0.5 1
+          |
+          |(bg_img=input_ismaster() ? -2 : input_track(0)) ? (
+          |  force_w &= -2; force_h &= -2;
+          |  force_w && !force_h ? force_h = (force_w * project_h / project_w)&-2;
+          |  force_h && !force_w ? force_w = (force_h * project_w / project_h)&-2;
+          |  force_w>0 && force_h>0 ? ( project_w=force_w; project_h=force_h );
+          |
+          |  w = opacity < 0.01 ? 0 : opacity > 0.99 ? 1 : opacity;
+          |  gfx_a2=0;
+          |  gfx_blit((w < 1 || clear < 0.5) ? bg_img : -2,1);
+          |
+          |  w > 0 ? (
+          |    gfx_mode = filter>0.5 ? 256 : 0;
+          |    gfx_a=w;
+          |    z = 10^(zoom/10);
+          |    dw = (project_w*z)&-2;
+          |    dh = (project_h*z)&-2;
+          |    x = (project_w - dw + xoffs*(project_w+dw))*.5;
+          |    y = (project_h - dh + yoffs*(project_h+dh))*.5;
+          |    rotate == 0 ? gfx_blit(0,paspect, x|0,y|0,dw,dh) : (
+          |      input_info(0,srcw,srch);
+          |      sc=2.0; sc2=sc*.5 - 0.5;
+          |      gfx_rotoblit(0,rotate*$pi/180,(x-dw*sc2)|0,(y-dh*sc2)|0,dw*sc,dh*sc, -srcw*sc2, -srch*sc2, srcw*sc, srch*sc);
+          |    );
+          |  );
+          |);
+        >
+        CODEPARM 1 0 0 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      >
+      PRESETNAME "Basic helpers: Track opacity/zoom/pan"
+      FLOATPOS 0 0 0 0
+      FXID {CDD5EF45-977E-41DD-B874-733565ED2A0B}
+      WAK 0 0
+      BYPASS 0 0 0
+      <VIDEO_EFFECT "Video processor" ""
+        <CODE
+          |// Item fades affect video
+          |input_track(0) > 0 ? (
+          |  input_info(0,project_w,project_h,0,ta=0);
+          |  ta < 1 ? (
+          |    gfx_blit(input_next_item(0),1);
+          |    (gfx_a=ta)>0 ? gfx_blit(0,1);
+          |  );
+          |);
+        >
+        CODEPARM 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+      >
+      PRESETNAME "Basic helpers: Item fades affect video"
+      FLOATPOS 0 0 0 0
+      FXID {EC70EA00-2905-47D1-82D3-5FC0084B1F62}
+      WAK 0 0
+    >
+  >
+  <TRACK {D409189B-47ED-4945-AAFF-4518E4FAA9BA}
+    NAME Design
+    PEAKCOL 29323534
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 1 1
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    SPACER 1
+    TRACKHEIGHT 25 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {D409189B-47ED-4945-AAFF-4518E4FAA9BA}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 24 52 943 438
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 1 0 0
+      <VST "VST: ReaLimit (Cockos)" realimit.dll 0 "" 1919708532<565354726C6D747265616C696D697400> ""
+        dG1scu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAMAAAAAEAAAAAABAA
+        AwAAAAAAAADQzMzMzMwMwB+F61G4HtW/AgAAAAAAAAAAAAAAAAAAAD+fduMQw8Y/
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {BC903AE2-2989-4653-800A-DF8AF76CEDAB}
+      WAK 0 0
+    >
+  >
+  <TRACK {2C609BF9-247C-473B-9C70-2CE4B7A9DB46}
+    NAME returns
+    PEAKCOL 30757575
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 1 1
+    BUSCOMP 1 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 -1 -1 -1
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    SPACER 1
+    TRACKHEIGHT 25 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {2C609BF9-247C-473B-9C70-2CE4B7A9DB46}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {C86ACDE7-C901-4CD0-8D3C-AFEE44D9C863}
+    NAME REV
+    PEAKCOL 30200671
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 -1 -1 -1
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C86ACDE7-C901-4CD0-8D3C-AFEE44D9C863}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 0 0 1092 713
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST3: ValhallaRoom (Valhalla DSP, LLC)" ValhallaRoom.vst3 0 "" 2089262988{5653545275756D76616C68616C6C6172} ""
+        jJ+HfO5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAuwMAAAEAAAD//xAA
+        qwMAAAEAAABWc3RXAAAACAAAAAEAAAAAQ2NuSwAAA5NGQkNoAAAAAlJ1dW0AAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC+1ZDMiG2AgAA
+        PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4gPFZhbGhhbGxhUm9vbSBwbHVnaW5WZXJzaW9uPSIyLjAuMCIgcHJlc2V0TmFtZT0iRGVmYXVsdCIg
+        bWl4PSIxLjAiIHByZWRlbGF5PSIwLjAxOTk5OTk5OTU1Mjk2NTE2IiBkZWNheT0iMC4wMzc0Mzc0Mzg5NjQ4NDM3NSIgSGlDdXQ9IjAuMTA2MDQwMjY5MTM2NDI4OCIg
+        ZWFybHlMYXRlTWl4PSIxLjAiIGxhdGVTaXplPSIwLjUiIGxhdGVDcm9zcz0iMS4wIiBsYXRlTW9kUmF0ZT0iMC4wOTA5MDkwOTM2MTgzOTI5NCIgbGF0ZU1vZERlcHRo
+        PSIwLjUiIFJUQmFzc011bHRpcGx5PSIwLjMzMzMzMzM0MzI2NzQ0MDgiIFJUWG92ZXI9IjAuMDkwOTA5MDkzNjE4MzkyOTQiIFJUSGlnaE11bHRpcGx5PSIwLjQ0NDQ0
+        NDQ3NzU1ODEzNiIgUlRIaWdoWG92ZXI9IjAuNTMwMjAxMzE1ODc5ODIxOCIgZWFybHlTaXplPSIwLjAyOTAyOTAyODQ5MDE4NTc0IiBlYXJseUNyb3NzPSIwLjEwMDAw
+        MDAwMTQ5MDExNjEiIGVhcmx5TW9kUmF0ZT0iMC4wOTA5MDkwOTM2MTgzOTI5NCIgZWFybHlNb2REZXB0aD0iMC4wIiBlYXJseVNlbmQ9IjAuMCIgZGlmZnVzaW9uPSIx
+        LjAiIHR5cGU9IjAuMDgzMzMzMzM1ODE2ODYwMiIgc3BhY2U9IjAuMCIgTG9DdXQ9IjAuMCIgbWl4TG9jaz0iMCIgdWlXaWR0aD0iODA1IiB1aUhlaWdodD0iNDYwIiBl
+        YXJseUxhdGVUYWJTdGF0ZT0iMCIvPgAAAAAAAAAAAEpVQ0VQcml2YXRlRGF0YQABAUJ5cGFzcwABAQMAHQAAAAAAAABKVUNFUHJpdmF0ZURhdGEAAAAAAAAAAA==
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {A45D07A7-D66B-4085-B7E9-086A0237E642}
+      WAK 0 0
+    >
+  >
+  <TRACK {BD4C5C42-F475-4B3D-8F06-642A1635B750}
+    NAME DEL
+    PEAKCOL 27585672
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 2 -1
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 -1 -1 -1
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {BD4C5C42-F475-4B3D-8F06-642A1635B750}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 0 0 1355 681
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST3: ValhallaDelay (Valhalla DSP, LLC)" ValhallaDelay.vst3 0 "" 1674641571{565354644C617976616C68616C6C6164} ""
+        owDRY+5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAnwQAAAEAAAD//xAA
+        jwQAAAEAAABWc3RXAAAACAAAAAEAAAAAQ2NuSwAABHdGQkNoAAAAAmRMYXkAAgUCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD31ZDMiGaAwAA
+        PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4gPFZhbGhhbGxhRGVsYXkgcGx1Z2luVmVyc2lvbj0iMi41LjIiIHByZXNldE5hbWU9IkRlZmF1bHQi
+        IE1peD0iMS4wIiBEZWxheVN0eWxlPSIwLjI5ODAwMDAwNzg2NzgxMzEiIERlbGF5TFN5bmM9IjAuMjUiIERlbGF5TE5vdGU9IjAuMjAwMDAwMDAyOTgwMjMyMiIgRGVs
+        YXlMX01zPSIwLjMwMDAwMDAxMTkyMDkyOSIgRGVsYXlSU3luYz0iMC4yNSIgRGVsYXlSTm90ZT0iMC4yMDAwMDAwMDI5ODAyMzIyIiBEZWxheVJfTXM9IjAuMzAwMDAw
+        MDExOTIwOTI5IiBEZWxheVNwcmVhZD0iMC41IiBEZWxheVNwYWNpbmc9IjAuNSIgRGVsYXlSYXRpbz0iMC42MTQxNDE0MDQ2Mjg3NTM3IiBSZXBlYXRTd2VsbD0iMS4w
+        IiBUYXBBPSIxLjAiIFRhcEI9IjEuMCIgVGFwQz0iMS4wIiBUYXBEPSIxLjAiIEZlZWRiYWNrPSIwLjM0OTk5OTk5NDAzOTUzNTUiIFdpZHRoPSIxLjAiIERyaXZlSW49
+        IjAuMjI0MDAwMDA2OTE0MTM4OCIgQWdlPSIwLjI1MDk5OTk4NzEyNTM5NjciIERpZmZ1c2lvbj0iMC4wNzQwMDAwMDA5NTM2NzQzMiIgRGlmZlNpemU9IjEuMCIgTG93
+        Q3V0PSIwLjAzNTAwMDAwMDE0OTAxMTYxIiBIaWdoQ3V0PSIxLjAiIE1vZFJhdGU9IjAuMjczODM0MTA5MzA2MzM1NCIgTW9kRGVwdGg9IjAuMCIgV293PSIwLjUiIEZs
+        dXR0ZXI9IjAuNSIgRnJlcVNoaWZ0PSIwLjUiIEZyZXFEZXR1bmU9IjAuNTc5OTk5OTgzMzEwNjk5NSIgUGl0Y2hTaGlmdD0iMC41IiBQaXRjaERldHVuZT0iMC41IiBN
+        b2RlPSIwLjA4MzMzMzMzNTgxNjg2MDIiIEVyYT0iMC42NjY2NjY2ODY1MzQ4ODE2IiBEdWNraW5nPSIwLjAiIFJlc2VydmVkMj0iMC4wIiBSZXNlcnZlZDM9IjAuMCIg
+        UmVzZXJ2ZWQ0PSIwLjAiIG1peExvY2s9IjAiIHVpV2lkdGg9Ijk0NSIgdWlIZWlnaHQ9IjQzNSIvPgAAAAAAAAAAAEpVQ0VQcml2YXRlRGF0YQABAUJ5cGFzcwABAQMA
+        HQAAAAAAAABKVUNFUHJpdmF0ZURhdGEAAAAAAAAAAA==
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {307BF444-7D78-4643-968B-71E69729C76C}
+      WAK 0 0
+    >
+  >
+  <TRACK {89F23D86-4C19-4416-A93A-42CFAA64072A}
+    NAME "Foley - MONO"
+    PEAKCOL 32755580
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 1 1
+    BUSCOMP 2 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    SPACER 1
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {89F23D86-4C19-4416-A93A-42CFAA64072A}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 56 84 482 310
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <VST "VST3: kHs Stereo (Kilohearts)" "kHs Stereo.vst3" 0 "" 1797913142{2A9E7892001C49C6003552A000F21CE9} ""
+        Nvopa+5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAQgIAAAEAAAD//xAA
+        MgIAAAEAAAABAAAAKgIAAFBLAwQUAAgICADDcTZaAAAAAAAAAAAAAAAACgAAAHN0YXRlLmpzb27t20tqwzAQBuC1fIoiuuwiXXTTO/QEpRjFnjgiehg9EtqQu1eSI8eh
+        6a6UFv5NQKPR6PM4DxzQsWFcUxD8+e7YMMZFDFvr0ohvwlbuJbmBeMNODylvT85La2rqxjotQk595A85MKo4SFMCq6dVXTU68hTqolGEbc6YVhih6TKiXgbq8zi4OO+q
+        bU+qLu9pI6IK/jxmXMmOjKdW2W5X1EJ5KuVSPSPWalFwit6H97FsOtea4loaqeXHlL8sE0v5Q5supJO5AWk0yK49WLcTzkbzZcUoHJnQDmlyzHO5F+ViGB+UXafM2W+i
+        frF9VCKkwn5KPnuuwq85xsqaNBdEui2lp6VqDnkbXUdXIaETLixqplgX3Z6uQzfbtGzURcLL1HmD4/c73/D9Egad+RedwW0CBm9gYPBpAgYYfAMDAwwwwPxBDH4OgAEG
+        GGCAAQaPKsAAAwwwwAADDDDAAAMMHlWAAQYYYIABBhhggAEGGGCAAQYYYBj+LAIGmB/E5Ne3knZJqufrmnrg7iD76cThtBPXsmxRjywKs5ibq/hAjmw+gdicmk9QSwcI
+        ZaCBdKQBAAAjOQAAUEsBAgAAFAAICAgAw3E2WmWggXSkAQAAIzkAAAoAAAAAAAAAAAAAAAAAAAAAAHN0YXRlLmpzb25QSwUGAAAAAAEAAQA4AAAA3AEAAAAAAAAAAAAA
+        AAA=
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {7D2E1C20-3020-4244-8557-47CC719CF979}
+      WAK 0 0
+      BYPASS 1 0 0
+      <VST "VST: ReaLimit (Cockos)" realimit.dll 0 "" 1919708532<565354726C6D747265616C696D697400> ""
+        dG1scu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAMAAAAAEAAAAAABAA
+        AwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAD+fduMQw8Y/
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {9C019F59-44BC-4F02-85D7-30314D863D60}
+      WAK 0 0
+    >
+  >
+  <TRACK {C3719A72-E0C8-4DC4-BDEB-2816C82BBE42}
+    NAME Killer
+    PEAKCOL 26010792
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 1 1
+    BUSCOMP 1 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {C3719A72-E0C8-4DC4-BDEB-2816C82BBE42}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 24 52 943 438
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 1 0 0
+      <VST "VST: ReaLimit (Cockos)" realimit.dll 0 "" 1919708532<565354726C6D747265616C696D697400> ""
+        dG1scu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAMAAAAAEAAAAAABAA
+        AwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAD+fduMQw8Y/
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {7EEAE93F-50BD-40D6-9435-EA4A1D48A658}
+      WAK 0 0
+    >
+  >
+  <TRACK {1599FCC1-8856-433E-9501-308F5BA4C058}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {1599FCC1-8856-433E-9501-308F5BA4C058}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {AF499F41-BE72-41A9-AD2A-B3D82FB7BA08}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 2 -1
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {AF499F41-BE72-41A9-AD2A-B3D82FB7BA08}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {D128BEFB-65D8-41DF-8C62-700A3B14B872}
+    NAME Victim
+    PEAKCOL 31220478
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 1 1
+    BUSCOMP 1 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {D128BEFB-65D8-41DF-8C62-700A3B14B872}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 24 52 655 408
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 1 0 0
+      <VST "VST: ReaLimit (Cockos)" realimit.dll 0 "" 1919708532<565354726C6D747265616C696D697400> ""
+        dG1scu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAMAAAAAEAAAAAABAA
+        AwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAD+fduMQw8Y/
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {1F6E25B2-039D-4A10-BD08-769556A957C9}
+      WAK 0 0
+    >
+  >
+  <TRACK {DB820F50-E430-4ED1-B7D9-EBD74C6FF377}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {DB820F50-E430-4ED1-B7D9-EBD74C6FF377}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {579C782B-ACC7-4193-B379-5504AEDAEBF0}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 2 -2
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {579C782B-ACC7-4193-B379-5504AEDAEBF0}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <PANENV2
+      EGUID {AFB724AB-0079-4654-8FED-DCD29BF04F28}
+      ACT 0 -1
+      VIS 0 1 1
+      LANEHEIGHT 0 1
+      ARM 0
+      DEFSHAPE 0 -1 -1
+      PT 0 0 0
+    >
+  >
+  <TRACK {CC933927-FC4A-407A-B774-C3D26816ADDA}
+    NAME "gore - Mono"
+    PEAKCOL 16777386
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 1 1
+    BUSCOMP 2 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {CC933927-FC4A-407A-B774-C3D26816ADDA}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 24 52 966 438
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 1 0 0
+      <VST "VST: ReaLimit (Cockos)" realimit.dll 0 "" 1919708532<565354726C6D747265616C696D697400> ""
+        dG1scu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAMAAAAAEAAAAAABAA
+        AwAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAD+fduMQw8Y/
+        AAAQAAAA
+      >
+      FLOATPOS 56 84 736 391
+      FXID {227F4A73-B224-4AD4-839A-08710BB82AB0}
+      WAK 0 0
+      BYPASS 0 0 0
+      <VST "VST3: kHs Stereo (Kilohearts)" "kHs Stereo.vst3" 0 "" 1797913142{2A9E7892001C49C6003552A000F21CE9} ""
+        Nvopa+5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAQgIAAAEAAAD//xAA
+        MgIAAAEAAAABAAAAKgIAAFBLAwQUAAgICADDcTZaAAAAAAAAAAAAAAAACgAAAHN0YXRlLmpzb27t20tqwzAQBuC1fIoiuuwiXXTTO/QEpRjFnjgiehg9EtqQu1eSI8eh
+        6a6UFv5NQKPR6PM4DxzQsWFcUxD8+e7YMMZFDFvr0ohvwlbuJbmBeMNODylvT85La2rqxjotQk595A85MKo4SFMCq6dVXTU68hTqolGEbc6YVhih6TKiXgbq8zi4OO+q
+        bU+qLu9pI6IK/jxmXMmOjKdW2W5X1EJ5KuVSPSPWalFwit6H97FsOtea4loaqeXHlL8sE0v5Q5supJO5AWk0yK49WLcTzkbzZcUoHJnQDmlyzHO5F+ViGB+UXafM2W+i
+        frF9VCKkwn5KPnuuwq85xsqaNBdEui2lp6VqDnkbXUdXIaETLixqplgX3Z6uQzfbtGzURcLL1HmD4/c73/D9Egad+RedwW0CBm9gYPBpAgYYfAMDAwwwwPxBDH4OgAEG
+        GGCAAQaPKsAAAwwwwAADDDDAAAMMHlWAAQYYYIABBhhggAEGGGCAAQYYYBj+LAIGmB/E5Ne3knZJqufrmnrg7iD76cThtBPXsmxRjywKs5ibq/hAjmw+gdicmk9QSwcI
+        ZaCBdKQBAAAjOQAAUEsBAgAAFAAICAgAw3E2WmWggXSkAQAAIzkAAAoAAAAAAAAAAAAAAAAAAAAAAHN0YXRlLmpzb25QSwUGAAAAAAEAAQA4AAAA3AEAAAAAAAAAAAAA
+        AAA=
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {78676514-39D0-485A-9C1F-2FC5760F3037}
+      WAK 0 0
+    >
+  >
+  <TRACK {2C581D27-B730-489F-A5C4-B14E57970D6D}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {2C581D27-B730-489F-A5C4-B14E57970D6D}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {39D42C49-ED73-4097-AA33-C6F3344E3034}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 2 -1
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {39D42C49-ED73-4097-AA33-C6F3344E3034}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {821BAA80-4867-4AEB-9655-B60678445661}
+    NAME "Sweetner - ST"
+    PEAKCOL 26655215
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 1 1
+    BUSCOMP 2 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {821BAA80-4867-4AEB-9655-B60678445661}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 56 84 966 438
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 1 0 0
+      <VST "VST: ReaLimit (Cockos)" realimit.dll 0 "" 1919708532<565354726C6D747265616C696D697400> ""
+        dG1scu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAMAAAAAEAAAAAABAA
+        AwAAAAAAAAAAAAAAAAAAAB+F61G4HtW/AgAAAAAAAAAAAAAAAAAAAD+fduMQw8Y/
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {9BFEF29F-3258-4A17-A99C-A2F0771AC3F5}
+      WAK 0 0
+    >
+  >
+  <TRACK {44219D9E-8CB1-458E-BD3C-37540B66E275}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {44219D9E-8CB1-458E-BD3C-37540B66E275}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {A0489CC7-EBE3-4D11-A6A8-579806BBEE22}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 2 -1
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {A0489CC7-EBE3-4D11-A6A8-579806BBEE22}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {9DD1FAAD-EA6C-4D3B-BF1C-A28FAF76AAED}
+    NAME "Woosh - ST"
+    PEAKCOL 26302601
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 1 1
+    BUSCOMP 2 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {9DD1FAAD-EA6C-4D3B-BF1C-A28FAF76AAED}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <VOLENV2
+      EGUID {EE4C241F-C1E9-43C2-82AB-F923EADCEA81}
+      ACT 0 -1
+      VIS 0 1 1
+      LANEHEIGHT 0 0
+      ARM 0
+      DEFSHAPE 0 -1 -1
+      VOLTYPE 1
+      PT 0 1 0
+    >
+    <FXCHAIN
+      WNDRECT 24 52 943 438
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 1 0 0
+      <VST "VST: ReaLimit (Cockos)" realimit.dll 0 "" 1919708532<565354726C6D747265616C696D697400> ""
+        dG1scu5e7f4CAAAAAQAAAAAAAAACAAAAAAAAAAIAAAABAAAAAAAAAAIAAAAAAAAAMAAAAAEAAAAAABAA
+        AwAAAAAAAAAAAAAAAAAAAB+F61G4HtW/AgAAAAAAAAAAAAAAAAAAAD+fduMQw8Y/
+        AAAQAAAA
+      >
+      FLOATPOS 0 0 0 0
+      FXID {1CA62E80-E30B-4567-B5AE-B0AC813A800A}
+      WAK 0 0
+    >
+  >
+  <TRACK {B8227DE5-D0C2-4DB3-A550-CEF3EDAC4B4B}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {B8227DE5-D0C2-4DB3-A550-CEF3EDAC4B4B}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <TRACK {241450A8-D9AB-4287-AA16-A940C6622112}
+    NAME ""
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 2 -2
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 1 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {241450A8-D9AB-4287-AA16-A940C6622112}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+  >
+  <EXTENSIONS
+  >
+>

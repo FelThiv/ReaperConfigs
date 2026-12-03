@@ -1,26 +1,40 @@
-F	fx:VST3: Snap Heap (Kilohearts)
-F	fx:VST3: kHs Shaper Table (Kilohearts)
-F	fx:VST3: kHs Flanger (Kilohearts)
-F	fx:VST3: kHs Convolver (Kilohearts)
-F	fx:VST3: kHs Reverser (Kilohearts)
-F	fx:VST3: kHs Limiter (Kilohearts)
-F	fx:VST3: kHs Reverb (Kilohearts)
-F	fx:VST3: kHs Transient Shaper (Kilohearts)
-F	fx:VST3: Faturator (Kilohearts)
-F	fx:VST3: ValhallaRoom (Valhalla DSP, LLC)
-F	fx:VST3: kHs Distortion (Kilohearts)
-F	fx:VST3: kHs Filter (Kilohearts)
-F	fx:VST3: Disperser (Kilohearts)
-F	fx:VST3: ValhallaSupermassive (Valhalla DSP, LLC)
-F	fx:VST3: kHs Frequency Shifter (Kilohearts)
-F	fx:VST3: kHs Shaper (Kilohearts)
-F	fx:VST3: kHs Phaser (Kilohearts)
-F	fx:VST3: kHs Pitch Shifter (Kilohearts)
-F	fx:VST3: kHs Ring Mod (Kilohearts)
+F	act:_RS609e9c538c550e740a0573766ce1531a9f5be9af
+F	fx:VST3: Uberloud (BOOM Interactive)
 F	fx:VST3: kHs Chorus (Kilohearts)
+F	fx:VST3: Snap Heap (Kilohearts)
+F	fx:VST3: kHs Clipper (Kilohearts)
+F	fx:VST3: kHs Bitcrush (Kilohearts)
 F	fx:VST3: kHs Stereo (Kilohearts)
-F	fx:VST3: ValhallaDelay (Valhalla DSP, LLC)
-U	act:_RSfc8078f60509dac82dbba66bd93103245d63db60	3	1796277079
-U	fx:VST3: Disperser (Kilohearts)	1	1796275691
-U	act:_RS0d0c34d1085c3b68d69480fead5fbd209d255b07	1	1796275666
-U	act:_RS1a613f3b316ad185cbf4de15a191296b5c28ae3e	1	1796275636
+F	fx:VST3: Disperser (Kilohearts)
+F	fx:VST3: kHs Distortion (Kilohearts)
+F	fx:VST3: kHs Phaser (Kilohearts)
+F	fx:VST: ReaPitch (Cockos)
+F	chain:TheClassics
+F	fx:VST3i: Phase Plant (Kilohearts)
+F	fx:VST3: kHs Convolver (Kilohearts)
+U	act:_RSfc8078f60509dac82dbba66bd93103245d63db60	6	1796313182
+U	act:_RS2e886dd0e3dfb99d99c21323419b481ebdb9dc53	1	1796310273
+U	act:_RSf9783dff2e5489e18ede0f9afe30e74785716577	2	1796252256
+U	act:_RS98308506ddd0096a4fc91cd7fa99b6fbca5e9a05	1	1796251477
+U	template:Synth___Phaseplant	5	1796247238
+U	template:___Graveyard	1	1796247039
+U	act:_RS9da0bc909a3730b2403e2b12ea8eaf5063f70c90	3	1796244966
+U	fx:VST3: kHs Clipper (Kilohearts)	2	1796244895
+U	chain:TheClassics	2	1796244869
+U	fx:VST: ReaPitch (Cockos)	2	1796050463
+U	fx:JS: Pitch Shifter 2	1	1795815762
+U	fx:VST3: Bass XXL (Denise Audio)	1	1795815697
+U	fx:JS: Phase Rotator	1	1795815649
+U	act:8	1	1795815613
+U	fx:VST3: kHs Reverser (Kilohearts)	1	1795815573
+U	fx:VST3: kHs Stereo (Kilohearts)	1	1795815557
+U	fx:VST3: Disperser (Kilohearts)	1	1795815528
+U	fx:VST3: kHs Transient Shaper (Kilohearts)	1	1795815318
+U	fx:VST3: kHs Bitcrush (Kilohearts)	1	1795815260
+U	fx:VST3: Uberloud (BOOM Interactive)	5	1795815245
+U	fx:VST3: kHs Filter Table (Kilohearts)	1	1795814841
+U	act:_AK_ReaWwise_Open	1	1795814616
+U	act:_RS609e9c538c550e740a0573766ce1531a9f5be9af	2	1795814486
+U	act:_S&M_REMOVE_FX	1	1795814207
+U	act:7	1	1795814124
+U	chain:masterAMB1	1	1795813953

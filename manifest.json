@@ -17,7 +17,8 @@
         "clap*",
         "lv2*",
         "au*",
-        "dx*"
+        "dx*",
+        "asiochan*"
       ],
       "ignore_keys": {
         "reaper": [
@@ -97,7 +98,13 @@
           "*wnd_x*",
           "*wnd_y*",
           "*wnd_w*",
-          "*wnd_h*"
+          "*wnd_h*",
+          "wnd_left",
+          "wnd_top",
+          "wnd_right",
+          "wnd_bottom",
+          "wndx",
+          "wndy"
         ]
       }
     },
@@ -116,7 +123,13 @@
           "*wnd_h*",
           "*window_pos*",
           "*last_dir*",
-          "*last_path*"
+          "*last_path*",
+          "wnd_left",
+          "wnd_top",
+          "wnd_right",
+          "wnd_bottom",
+          "wndx",
+          "wndy"
         ]
       }
     }
