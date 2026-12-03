@@ -1,18 +1,18 @@
-F	fx:VST3: Disperser (Kilohearts)
-F	fx:VST3: kHs Convolver (Kilohearts)
-F	fx:VST3: kHs Distortion (Kilohearts)
-F	fx:VST3: kHs Bitcrush (Kilohearts)
-F	fx:VST: ReaPitch (Cockos)
-F	fx:VST3i: Phase Plant (Kilohearts)
-F	fx:VST3: kHs Stereo (Kilohearts)
-F	fx:VST3: kHs Clipper (Kilohearts)
-F	fx:VST3: kHs Chorus (Kilohearts)
-F	fx:VST3: Snap Heap (Kilohearts)
-F	act:_RS609e9c538c550e740a0573766ce1531a9f5be9af
-F	fx:VST3: kHs Phaser (Kilohearts)
 F	chain:TheClassics
+F	fx:VST3: Snap Heap (Kilohearts)
+F	fx:VST3: kHs Convolver (Kilohearts)
 F	fx:VST3: Uberloud (BOOM Interactive)
-U	act:_RSfc8078f60509dac82dbba66bd93103245d63db60	7	1796314533
+F	fx:VST3i: Phase Plant (Kilohearts)
+F	act:_RS609e9c538c550e740a0573766ce1531a9f5be9af
+F	fx:VST3: kHs Chorus (Kilohearts)
+F	fx:VST: ReaPitch (Cockos)
+F	fx:VST3: kHs Bitcrush (Kilohearts)
+F	fx:VST3: kHs Distortion (Kilohearts)
+F	fx:VST3: Disperser (Kilohearts)
+F	fx:VST3: kHs Stereo (Kilohearts)
+F	fx:VST3: kHs Phaser (Kilohearts)
+F	fx:VST3: kHs Clipper (Kilohearts)
+U	act:_RSfc8078f60509dac82dbba66bd93103245d63db60	8	1796316731
 U	act:_RS2e886dd0e3dfb99d99c21323419b481ebdb9dc53	1	1796310273
 U	act:_RSf9783dff2e5489e18ede0f9afe30e74785716577	2	1796252256
 U	act:_RS98308506ddd0096a4fc91cd7fa99b6fbca5e9a05	1	1796251477
