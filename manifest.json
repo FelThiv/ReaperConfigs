@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "normalize_resource_paths": true,
+  "ini_files": [
+    {
+      "path": "reaper.ini",
+      "enabled": true,
+      "ignore_sections": [
+        "recent",
+        "verchk",
+        "reaper_imgui*",
+        "reaper_explorer",
+        "audioconfig*",
+        "mididevs*",
+        "jsfx*",
+        "vst*",
+        "clap*",
+        "lv2*",
+        "au*",
+        "dx*"
+      ],
+      "ignore_keys": {
+        "reaper": [
+          "audiodev*",
+          "audio_*",
+          "asio_*",
+          "wasapi_*",
+          "waveout_*",
+          "dsound_*",
+          "ks_*",
+          "coreaudio_*",
+          "alsa_*",
+          "jack_*",
+          "pulse_*",
+          "pipewire_*",
+          "dummy_*",
+          "mididev*",
+          "midiin*",
+          "midiout*",
+          "csurf_*",
+          "osc_*",
+          "web_*",
+          "vstpath*",
+          "clappath*",
+          "lv2path*",
+          "aupath*",
+          "dxpath*",
+          "reapack*",
+          "defsavepath",
+          "defrenderpath",
+          "renderpath*",
+          "projrecpath",
+          "altpeakpath",
+          "peakcache*",
+          "temppath",
+          "lastproju*",
+          "lastproj*",
+          "lastproject*",
+          "lastcwd*",
+          "lastdir*",
+          "last_*_path",
+          "last_*_dir",
+          "fxchainpath",
+          "tracktemplatepath",
+          "projecttemplatepath",
+          "scriptpath",
+          "wnd_*",
+          "mainwnd_*",
+          "prefs_*",
+          "prefspage*",
+          "routingwnd_*",
+          "perf_*",
+          "bigclock_*",
+          "transport_*",
+          "actionwnd_*",
+          "fxadd_*",
+          "fxwnd_*",
+          "fxchainwnd_*",
+          "mediaexplorer_*",
+          "midiedit_*",
+          "itemprop_*",
+          "renderwnd_*",
+          "splash*",
+          "dock*",
+          "mixerx",
+          "mixery",
+          "mixerw",
+          "mixerh",
+          "lastver*",
+          "numrecent",
+          "maxrecent",
+          "workthreads",
+          "workthread*",
+          "audiothread*"
+        ],
+        "*": [
+          "*wnd_x*",
+          "*wnd_y*",
+          "*wnd_w*",
+          "*wnd_h*"
+        ]
+      }
+    },
+    {
+      "path": "reaper-extstate.ini",
+      "enabled": true,
+      "ignore_sections": [
+        "FT_ConfigSync*",
+        "ReaPack*"
+      ],
+      "ignore_keys": {
+        "*": [
+          "*wnd_x*",
+          "*wnd_y*",
+          "*wnd_w*",
+          "*wnd_h*",
+          "*window_pos*",
+          "*last_dir*",
+          "*last_path*"
+        ]
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "reaper-kb.ini",
+      "enabled": true
+    },
+    {
+      "path": "reaper-menu.ini",
+      "enabled": true
+    },
+    {
+      "path": "reaper-mouse.ini",
+      "enabled": true
+    },
+    {
+      "path": "reaper-fxfolders.ini",
+      "enabled": true
+    },
+    {
+      "path": "reapack.ini",
+      "enabled": true
+    },
+    {
+      "path": "Data/FT_CommandLauncher.txt",
+      "enabled": true
+    },
+    {
+      "path": "reaper-screensets.ini",
+      "enabled": false
+    }
+  ],
+  "folders": [
+    {
+      "path": "ColorThemes",
+      "enabled": true,
+      "exclude": [
+        "*.tmp",
+        "*.bak",
+        ".DS_Store",
+        "Thumbs.db",
+        "desktop.ini"
+      ]
+    },
+    {
+      "path": "FXChains",
+      "enabled": true,
+      "exclude": [
+        "*.tmp",
+        "*.bak",
+        ".DS_Store",
+        "Thumbs.db",
+        "desktop.ini"
+      ]
+    },
+    {
+      "path": "TrackTemplates",
+      "enabled": true,
+      "exclude": [
+        "*.tmp",
+        "*.bak",
+        ".DS_Store",
+        "Thumbs.db",
+        "desktop.ini"
+      ]
+    },
+    {
+      "path": "ProjectTemplates",
+      "enabled": true,
+      "exclude": [
+        "*.tmp",
+        "*.bak",
+        ".DS_Store",
+        "Thumbs.db",
+        "desktop.ini"
+      ]
+    },
+    {
+      "path": "KeyMaps",
+      "enabled": true,
+      "exclude": [
+        "*.tmp",
+        "*.bak",
+        ".DS_Store",
+        "Thumbs.db",
+        "desktop.ini"
+      ]
+    },
+    {
+      "path": "MenuSets",
+      "enabled": true,
+      "exclude": [
+        "*.tmp",
+        "*.bak",
+        ".DS_Store",
+        "Thumbs.db",
+        "desktop.ini"
+      ]
+    },
+    {
+      "path": "MouseMaps",
+      "enabled": true,
+      "exclude": [
+        "*.tmp",
+        "*.bak",
+        ".DS_Store",
+        "Thumbs.db",
+        "desktop.ini"
+      ]
+    },
+    {
+      "path": "Presets",
+      "enabled": true,
+      "exclude": [
+        "*.tmp",
+        "*.bak",
+        ".DS_Store",
+        "Thumbs.db",
+        "desktop.ini"
+      ]
+    },
+    {
+      "path": "Cursors",
+      "enabled": true,
+      "exclude": [
+        "*.tmp",
+        "*.bak",
+        ".DS_Store",
+        "Thumbs.db",
+        "desktop.ini"
+      ]
+    },
+    {
+      "path": "Data/toolbar_icons",
+      "enabled": true,
+      "exclude": [
+        "*.tmp",
+        "*.bak",
+        ".DS_Store",
+        "Thumbs.db",
+        "desktop.ini"
+      ]
+    }
+  ]
+}
