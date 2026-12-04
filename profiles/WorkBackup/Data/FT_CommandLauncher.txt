@@ -1,19 +1,28 @@
-F	fx:VST3: Disperser (Kilohearts)
-F	fx:VST3: Uberloud (BOOM Interactive)
-F	act:_RS609e9c538c550e740a0573766ce1531a9f5be9af
-F	chain:TheClassics
 F	fx:VST3: kHs Chorus (Kilohearts)
-F	fx:VST3: kHs Clipper (Kilohearts)
-F	fx:VST3: kHs Phaser (Kilohearts)
 F	fx:VST3: kHs Bitcrush (Kilohearts)
+F	act:_RS47a5df3b692e423ed5b81a553ef96fad45818f69
+F	fx:VST3: kHs Distortion (Kilohearts)
+F	chain:TheClassics
+F	act:_RS0d0c34d1085c3b68d69480fead5fbd209d255b07
+F	act:_RS609e9c538c550e740a0573766ce1531a9f5be9af
 F	fx:VST3: kHs Stereo (Kilohearts)
+F	fx:VST: ReaPitch (Cockos)
+F	fx:VST3: Snap Heap (Kilohearts)
 F	fx:VST3i: Phase Plant (Kilohearts)
 F	fx:VST3: kHs Convolver (Kilohearts)
-F	fx:VST: ReaPitch (Cockos)
-F	fx:VST3: kHs Distortion (Kilohearts)
-F	fx:VST3: Snap Heap (Kilohearts)
-U	act:_RSfc8078f60509dac82dbba66bd93103245d63db60	10	1796317814
-U	act:_RS2e886dd0e3dfb99d99c21323419b481ebdb9dc53	1	1796310273
+F	fx:VST3: Disperser (Kilohearts)
+F	fx:VST3: kHs Phaser (Kilohearts)
+F	act:_RS1a613f3b316ad185cbf4de15a191296b5c28ae3e
+F	act:_RSfc8078f60509dac82dbba66bd93103245d63db60
+F	fx:VST3: Uberloud (BOOM Interactive)
+F	fx:VST3: kHs Clipper (Kilohearts)
+F	act:_RS2e886dd0e3dfb99d99c21323419b481ebdb9dc53
+F	act:_RSc8882d3940bc6debf9d7d13f0f2e031af0b6be62
+U	act:_RSfc8078f60509dac82dbba66bd93103245d63db60	13	1796398265
+U	act:_RS47a5df3b692e423ed5b81a553ef96fad45818f69	7	1796325773
+U	fx:VST3: Snap Heap (Kilohearts)	1	1796321892
+U	act:_RS609e9c538c550e740a0573766ce1531a9f5be9af	3	1796320288
+U	act:_RS2e886dd0e3dfb99d99c21323419b481ebdb9dc53	2	1796319749
 U	act:_RSf9783dff2e5489e18ede0f9afe30e74785716577	2	1796252256
 U	act:_RS98308506ddd0096a4fc91cd7fa99b6fbca5e9a05	1	1796251477
 U	template:Synth___Phaseplant	5	1796247238
@@ -34,7 +43,6 @@ U	fx:VST3: kHs Bitcrush (Kilohearts)	1	1795815260
 U	fx:VST3: Uberloud (BOOM Interactive)	5	1795815245
 U	fx:VST3: kHs Filter Table (Kilohearts)	1	1795814841
 U	act:_AK_ReaWwise_Open	1	1795814616
-U	act:_RS609e9c538c550e740a0573766ce1531a9f5be9af	2	1795814486
 U	act:_S&M_REMOVE_FX	1	1795814207
 U	act:7	1	1795814124
 U	chain:masterAMB1	1	1795813953
